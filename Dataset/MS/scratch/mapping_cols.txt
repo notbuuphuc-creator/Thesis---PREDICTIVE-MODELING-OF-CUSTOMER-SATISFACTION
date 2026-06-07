@@ -1,0 +1,5 @@
+0: STT
+1: Chiều RSQS
+2: Nội dung criteria (Câu hỏi)
+3: Nguồn dữ liệu
+4: Ghi chú

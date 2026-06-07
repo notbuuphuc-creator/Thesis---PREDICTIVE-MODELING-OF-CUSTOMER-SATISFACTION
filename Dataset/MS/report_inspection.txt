@@ -1,0 +1,192 @@
+
+--- Month: 202510 ---
+
+Sheet: Mystery
+Columns: ['Stt', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Nhân viên', 'File ghi âm / ghi chú', 'Ngày thực hiện', 'Nội dung công việc', 'Category', 'KPI', 'Trả lời', 'Ghi chú', 'Scoring']
+Samples:
+   Stt Hệ thống          Mã cửa hàng                       Địa chỉ cửa hàng        Tỉnh      Miền  Nhân viên                                                                  File ghi âm / ghi chú Ngày thực hiện Nội dung công việc
+0    1       CPS  CPS-BDU-DAN-253NAN  253 Nguyễn An Ninh, Dĩ An, Bình Dương  Bình Dương  Miền Nam        NaN  https://drive.google.com/file/d/1E4xWPRh8R5ox9P2Dw1v258u0t9WZh635/view?usp=drive_link     07/10/2025          Tổng quan
+1    2       CPS  CPS-BDU-DAN-253NAN  253 Nguyễn An Ninh, Dĩ An, Bình Dương  Bình Dương  Miền Nam        NaN                                                                                    NaN     07/10/2025          Tổng quan
+2    3       CPS  CPS-BDU-DAN-253NAN  253 Nguyễn An Ninh, Dĩ An, Bình Dương  Bình Dương  Miền Nam        NaN                                                                                    NaN     07/10/2025          Tổng quan
+3    4       CPS  CPS-BDU-DAN-253NAN  253 Nguyễn An Ninh, Dĩ An, Bình Dương  Bình Dương  Miền Nam        NaN                                                                                    NaN     07/10/2025          Tổng quan
+4    5       CPS  CPS-BDU-DAN-253NAN  253 Nguyễn An Ninh, Dĩ An, Bình Dương  Bình Dương  Miền Nam        NaN                                                                                    NaN     07/10/2025          Tổng quan
+
+Sheet: Trade Audit Plus
+Columns: ['Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Nhân viên', 'Link hình ảnh ', 'Ngày thực hiện', 'Sub cate', 'Câu hỏi', 'Trả lời', 'Type', 'Target', 'Điểm', 'Ghi Chú Vì Sao Không Đạt Đủ Điểm', 'Note']
+Samples:
+    Chấm Hệ thống        Mã cửa hàng           Địa chỉ cửa hàng     Tỉnh      Miền  Nhân viên                                                                         Link hình ảnh  Ngày thực hiện  Sub cate
+0  Lần 1       CPS  CPS-BTR-BTR-15DK  15C ĐL Đồng Khởi, Bến Tre  Bến Tre  Miền Nam        NaN  https://drive.google.com/file/d/1Ek1jE79AA3WgJWYxG7OFCOtk_PF0DuOA/view?usp=drive_link     06/10/2025  Bắt buộc
+1  Lần 1       CPS  CPS-BTR-BTR-15DK  15C ĐL Đồng Khởi, Bến Tre  Bến Tre  Miền Nam        NaN                                                                                    NaN     06/10/2025  Bắt buộc
+2  Lần 1       CPS  CPS-BTR-BTR-15DK  15C ĐL Đồng Khởi, Bến Tre  Bến Tre  Miền Nam        NaN                                                                                    NaN     06/10/2025  Bắt buộc
+3  Lần 1       CPS  CPS-BTR-BTR-15DK  15C ĐL Đồng Khởi, Bến Tre  Bến Tre  Miền Nam        NaN                                                                                    NaN     06/10/2025  Bắt buộc
+4  Lần 1       CPS  CPS-BTR-BTR-15DK  15C ĐL Đồng Khởi, Bến Tre  Bến Tre  Miền Nam        NaN                                                                                    NaN     06/10/2025  Bắt buộc
+
+Sheet: Trade Audit
+Columns: ['Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Nhân viên', 'Link hình ảnh ', 'Ngày thực hiện', 'Trade audit type', 'Category', 'Sub-category', 'KPI', 'Result', 'Ghi chú']
+Samples:
+    Chấm Hệ thống           Mã cửa hàng                                   Địa chỉ cửa hàng      Tỉnh      Miền  Nhân viên                                                                                                                                                                  Link hình ảnh  Ngày thực hiện Trade audit type
+0  Lần 1       CPS  CPS-AGI-LXG-1393THD  133 Trần Hưng Đạo, Thành Phố Long Xuyên, An Giang  An Giang  Miền Nam        NaN  https://drive.google.com/drive/folders/1zwnZqP6_ZtQ9eitcJ3PgwAl0WCVcOc7h?usp=drive_link, https://drive.google.com/file/d/1CZuIISrAtrvaE63e2qkuj0BFeUwPAIrN/view?usp=drive_link     11/10/2025       Cellphones
+1  Lần 1       CPS  CPS-AGI-LXG-1393THD  133 Trần Hưng Đạo, Thành Phố Long Xuyên, An Giang  An Giang  Miền Nam        NaN                                                                                                                                                                             NaN     11/10/2025       Cellphones
+2  Lần 1       CPS  CPS-AGI-LXG-1393THD  133 Trần Hưng Đạo, Thành Phố Long Xuyên, An Giang  An Giang  Miền Nam        NaN                                                                                                                                                                             NaN     11/10/2025       Cellphones
+3  Lần 1       CPS  CPS-AGI-LXG-1393THD  133 Trần Hưng Đạo, Thành Phố Long Xuyên, An Giang  An Giang  Miền Nam        NaN                                                                                                                                                                             NaN     11/10/2025       Cellphones
+4  Lần 1       CPS  CPS-AGI-LXG-1393THD  133 Trần Hưng Đạo, Thành Phố Long Xuyên, An Giang  An Giang  Miền Nam        NaN                                                                                                                                                                             NaN     11/10/2025       Cellphones
+
+--- Month: 202511 ---
+
+Sheet: Mystery
+Columns: ['Stt', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Nhân viên', 'File ghi âm / ghi chú', 'Ngày thực hiện', 'Nội dung công việc', 'Category', 'KPI', 'Trả lời', 'Ghi chú', 'Scoring', 'Pass', 'Fail']
+Samples:
+   Stt Hệ thống         Mã cửa hàng          Địa chỉ cửa hàng             Tỉnh      Miền  Nhân viên                                                                  File ghi âm / ghi chú Ngày thực hiện Nội dung công việc
+0    1       CPS  CPS-QNG-QNG-289QT  Số 289 đường Quang Trung  Tỉnh Quảng Ngãi  Miền Nam        NaN  https://drive.google.com/file/d/1aAyEo7gQgqovScAxGMXdlxJdk1bSPawH/view?usp=drive_link     2025-11-07          Tổng quan
+1    2       CPS  CPS-QNG-QNG-289QT  Số 289 đường Quang Trung  Tỉnh Quảng Ngãi  Miền Nam        NaN                                                                                    NaN     2025-11-07          Tổng quan
+2    3       CPS  CPS-QNG-QNG-289QT  Số 289 đường Quang Trung  Tỉnh Quảng Ngãi  Miền Nam        NaN                                                                                    NaN     2025-11-07          Tổng quan
+3    4       CPS  CPS-QNG-QNG-289QT  Số 289 đường Quang Trung  Tỉnh Quảng Ngãi  Miền Nam        NaN                                                                                    NaN     2025-11-07          Tổng quan
+4    5       CPS  CPS-QNG-QNG-289QT  Số 289 đường Quang Trung  Tỉnh Quảng Ngãi  Miền Nam        NaN                                                                                    NaN     2025-11-07          Tổng quan
+
+Sheet: Trade Audit Plus
+Columns: ['Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Nhân viên', 'Link hình ảnh ', 'Ngày thực hiện', 'Sub cate', 'Câu hỏi', 'Trả lời', 'Type', 'Target', 'Điểm', 'Ghi Chú Vì Sao Không Đạt Đủ Điểm', 'Note', 'sub-question', 'Must']
+Samples:
+    Chấm Hệ thống          Mã cửa hàng            Địa chỉ cửa hàng           Tỉnh      Miền  Nhân viên                                                                         Link hình ảnh  Ngày thực hiện           Sub cate
+0  Lần 1       CPS  CPS-AGI-LXG-912THD  Số 915 Đường Trần Hưng Đạo  Tỉnh An Giang  Miền Nam        NaN  https://drive.google.com/file/d/1Dqk9v6TqT1BtUFd2XmHUnVJMcAdfqTuY/view?usp=drive_link     2025-11-08          Thông tin
+1  Lần 1       CPS  CPS-AGI-LXG-912THD  Số 915 Đường Trần Hưng Đạo  Tỉnh An Giang  Miền Nam        NaN                                                                                    NaN     2025-11-08          Thông tin
+2  Lần 1       CPS  CPS-AGI-LXG-912THD  Số 915 Đường Trần Hưng Đạo  Tỉnh An Giang  Miền Nam        NaN                                                                                    NaN     2025-11-08          Thông tin
+3  Lần 1       CPS  CPS-AGI-LXG-912THD  Số 915 Đường Trần Hưng Đạo  Tỉnh An Giang  Miền Nam        NaN                                                                                    NaN     2025-11-08          Thông tin
+4  Lần 1       CPS  CPS-AGI-LXG-912THD  Số 915 Đường Trần Hưng Đạo  Tỉnh An Giang  Miền Nam        NaN                                                                                    NaN     2025-11-08  Vận hành cửa hàng
+
+Sheet: Trade Audit
+Columns: ['Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Nhân viên', 'Link hình ảnh ', 'Ngày thực hiện', 'Trade audit type', 'Category', 'Sub-category', 'KPI', 'Result', 'Ghi chú', 'Unnamed: 15']
+Samples:
+    Chấm Hệ thống         Mã cửa hàng                                 Địa chỉ cửa hàng              Tỉnh      Miền  Nhân viên                                                                           Link hình ảnh  Ngày thực hiện Trade audit type
+0  Lần 1       CPS  CPS-HNO-HMA-265LN  265 Lĩnh Nam, Phường Lĩnh Nam, Thành phố Hà Nội  Thành phố Hà Nội  Miền Bắc        NaN  https://drive.google.com/drive/folders/1z-Dqy3rWsxS67hGBr2LBPuYOr6mhxbwY?usp=drive_link     2025-11-08           Tủ máy
+1  Lần 1       CPS  CPS-HNO-HMA-265LN  265 Lĩnh Nam, Phường Lĩnh Nam, Thành phố Hà Nội  Thành phố Hà Nội  Miền Bắc        NaN                                                                                      NaN     2025-11-08           Tủ máy
+2  Lần 1       CPS  CPS-HNO-HMA-265LN  265 Lĩnh Nam, Phường Lĩnh Nam, Thành phố Hà Nội  Thành phố Hà Nội  Miền Bắc        NaN    https://drive.google.com/file/d/13K5M16HjWf4m0z8sxwhFA8CdY8-kWbi8/view?usp=drive_link     2025-11-08           Tủ máy
+3  Lần 1       CPS  CPS-HNO-HMA-265LN  265 Lĩnh Nam, Phường Lĩnh Nam, Thành phố Hà Nội  Thành phố Hà Nội  Miền Bắc        NaN                                                                                      NaN     2025-11-08           Tủ máy
+4  Lần 1       CPS  CPS-HNO-HMA-265LN  265 Lĩnh Nam, Phường Lĩnh Nam, Thành phố Hà Nội  Thành phố Hà Nội  Miền Bắc        NaN                                                                                      NaN     2025-11-08           Tủ máy
+
+--- Month: 202512 ---
+
+Sheet: Mystery
+Columns: ['Stt', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'File ghi âm / ghi chú', 'Ngày thực hiện', 'Nội dung công việc', 'Mã hạng mục', 'Category', 'KPI', 'Ghi chú trả lời', 'Trả lời', 'Scoring', 'Pass', 'Fail']
+Samples:
+   Stt Hệ thống          Mã cửa hàng                          Địa chỉ cửa hàng       Tỉnh      Miền                                                                  File ghi âm / ghi chú Ngày thực hiện Nội dung công việc Mã hạng mục
+0    1       CPS  CPS-BDI-QNH-669THD  Số 669 đường Trần Hưng Đạo, Tỉnh Gia Lai  Bình Định  Miền Nam  https://drive.google.com/file/d/160KvU_7ypDQuKyS5Tp5XVfsTBfRXZcHW/view?usp=drive_link     2025-12-10          Tổng quan        TTC1
+1    2       CPS  CPS-BDI-QNH-669THD  Số 669 đường Trần Hưng Đạo, Tỉnh Gia Lai  Bình Định  Miền Nam                                                                                    NaN     2025-12-10          Tổng quan        TTC2
+2    3       CPS  CPS-BDI-QNH-669THD  Số 669 đường Trần Hưng Đạo, Tỉnh Gia Lai  Bình Định  Miền Nam                                                                                    NaN     2025-12-10          Tổng quan        TTC3
+3    4       CPS  CPS-BDI-QNH-669THD  Số 669 đường Trần Hưng Đạo, Tỉnh Gia Lai  Bình Định  Miền Nam                                                                                    NaN     2025-12-10          Tổng quan        NVCB
+4    5       CPS  CPS-BDI-QNH-669THD  Số 669 đường Trần Hưng Đạo, Tỉnh Gia Lai  Bình Định  Miền Nam                                                                                    NaN     2025-12-10          Tổng quan        NVCB
+
+Sheet: Trade Audit Plus
+Columns: ['Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Link hình ảnh ', 'Ngày thực hiện', 'MSNV', 'Mã câu hỏi', 'Loại câu hỏi', 'Câu hỏi chính', 'Câu hỏi phụ', 'Câu trả lời', 'Trả lời ngay', 'Trả lời phụ\n(~3 min)', 'Trả lời có tài liệu', 'Thang điểm', 'Thực đạt', 'Ghi chú không có điểm', 'Note', 'sub-question', 'Must']
+Samples:
+    Chấm Hệ thống         Mã cửa hàng           Địa chỉ cửa hàng      Tỉnh      Miền                                                                         Link hình ảnh  Ngày thực hiện    MSNV Mã câu hỏi
+0  Lần 1       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Tỉnh An Giang  An Giang  Miền Nam  https://drive.google.com/file/d/1f8-4I0l_RrsUHK-yOKaHc7mPpOW7_3v9/view?usp=drive_link     10/12/2025  S03029        TT1
+1  Lần 1       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Tỉnh An Giang  An Giang  Miền Nam                                                                                    NaN     10/12/2025  S03029        TT2
+2  Lần 1       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Tỉnh An Giang  An Giang  Miền Nam                                                                                    NaN     10/12/2025  S03029        TT3
+3  Lần 1       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Tỉnh An Giang  An Giang  Miền Nam                                                                                    NaN     10/12/2025  S03029        TT4
+4  Lần 1       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Tỉnh An Giang  An Giang  Miền Nam                                                                                    NaN     10/12/2025  S03029        VH1
+
+Sheet: Trade Audit
+Columns: ['Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Link hình ảnh ', 'Ngày thực hiện', 'Trade audit type', 'Category', 'Sub-category', 'KPI', 'Result', 'Ghi chú', 'Unnamed: 14']
+Samples:
+    Chấm Hệ thống          Mã cửa hàng                             Địa chỉ cửa hàng         Tỉnh      Miền                                                                                                                                         Link hình ảnh  Ngày thực hiện Trade audit type    Category
+0  Lần 1       CPS  CPS-HCM-GVA-567LQD  Số 567 Lê Quang Định, Thành phố Hồ Chí Minh  Hồ Chí Minh  Miền Nam  https://drive.google.com/drive/u/0/folders/1SiXn7tWM8lmLV179bmS7-lUatKpzEzbs , https://drive.google.com/file/d/1Pj9mksOrdTHcTSr1s1Um5jPzVkUYnPBU/view     2025-12-09       Cellphones  BÀN TƯ VẤN
+1  Lần 1       CPS  CPS-HCM-GVA-567LQD  Số 567 Lê Quang Định, Thành phố Hồ Chí Minh  Hồ Chí Minh  Miền Nam                                                                                                                                                    NaN     2025-12-09       Cellphones  BÀN TƯ VẤN
+2  Lần 1       CPS  CPS-HCM-GVA-567LQD  Số 567 Lê Quang Định, Thành phố Hồ Chí Minh  Hồ Chí Minh  Miền Nam                                                                                                                                                    NaN     2025-12-09       Cellphones  BÀN TƯ VẤN
+3  Lần 1       CPS  CPS-HCM-GVA-567LQD  Số 567 Lê Quang Định, Thành phố Hồ Chí Minh  Hồ Chí Minh  Miền Nam                                                                                                                                                    NaN     2025-12-09       Cellphones  BÀN TƯ VẤN
+4  Lần 1       CPS  CPS-HCM-GVA-567LQD  Số 567 Lê Quang Định, Thành phố Hồ Chí Minh  Hồ Chí Minh  Miền Nam                                                                                 https://drive.google.com/file/d/1NoYv55iwMdg0ibVm2yRCJGThHGeBhpye/view     2025-12-09       Cellphones  BÀN TƯ VẤN
+
+--- Month: 202601 ---
+
+Sheet: Mystery
+Columns: ['Stt', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'File ghi âm / ghi chú', 'Ngày thực hiện', 'Nội dung công việc', 'Nội dung công việc.1', 'Mã hạng mục', 'Category', 'KPI', 'Ghi chú trả lời', 'Trả lời', 'Scoring', 'Pass', 'Fail']
+Samples:
+   Stt Hệ thống          Mã cửa hàng                                  Địa chỉ cửa hàng     Tỉnh      Miền                                                                  File ghi âm / ghi chú Ngày thực hiện Nội dung công việc Nội dung công việc.1
+0    1       CPS  CPS-DNA-LCH-749TDT  749 Tôn Đức Thắng, Phường Liên Chiểu, TP Đà Nẵng  Đà Nẵng  Miền Bắc  https://drive.google.com/file/d/13eN7LEo8VULFGqupZOndp4NfUVSRoLwl/view?usp=drive_link     2026-01-12           BẮT BUỘC            TỔNG QUAN
+1    2       CPS  CPS-DNA-LCH-749TDT  749 Tôn Đức Thắng, Phường Liên Chiểu, TP Đà Nẵng  Đà Nẵng  Miền Bắc                                                                                    NaN     2026-01-12           BẮT BUỘC            TỔNG QUAN
+2    3       CPS  CPS-DNA-LCH-749TDT  749 Tôn Đức Thắng, Phường Liên Chiểu, TP Đà Nẵng  Đà Nẵng  Miền Bắc                                                                                    NaN     2026-01-12           BẮT BUỘC            TỔNG QUAN
+3    4       CPS  CPS-DNA-LCH-749TDT  749 Tôn Đức Thắng, Phường Liên Chiểu, TP Đà Nẵng  Đà Nẵng  Miền Bắc                                                                                    NaN     2026-01-12           BẮT BUỘC            TỔNG QUAN
+4    5       CPS  CPS-DNA-LCH-749TDT  749 Tôn Đức Thắng, Phường Liên Chiểu, TP Đà Nẵng  Đà Nẵng  Miền Bắc                                                                                    NaN     2026-01-12           BẮT BUỘC            TỔNG QUAN
+
+Sheet: Trade Audit Plus
+Columns: ['Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Link hình ảnh ', 'Ngày thực hiện', 'MSNV', 'Loại câu hỏi', 'Đối tượng', 'Mã câu hỏi', 'Câu hỏi chính', 'Câu hỏi phụ', 'Câu trả lời', 'Trả lời ngay', 'Trả lời phụ\n(~3 min)', 'Trả lời có tài liệu', 'Thang điểm', 'Thực đạt', 'Ghi chú không có điểm', 'Note', 'sub-question', 'Must']
+Samples:
+    Chấm Hệ thống         Mã cửa hàng                              Địa chỉ cửa hàng    Tỉnh      Miền                                                                         Link hình ảnh  Ngày thực hiện    MSNV Loại câu hỏi
+0  Lần 1       CPS  CPS-HNO-HMA-546TD  546 Trương Định, Phường Tương Mai, TP Hà Nội  Hà Nội  Miền Bắc  https://drive.google.com/file/d/18y59857sK1PMRzpbO0XjEGcS3M5rf4T-/view?usp=drive_link     2026-01-16  S01561    THÔNG TIN
+1  Lần 1       CPS  CPS-HNO-HMA-546TD  546 Trương Định, Phường Tương Mai, TP Hà Nội  Hà Nội  Miền Bắc                                                                                    NaN     2026-01-16  S01561    THÔNG TIN
+2  Lần 1       CPS  CPS-HNO-HMA-546TD  546 Trương Định, Phường Tương Mai, TP Hà Nội  Hà Nội  Miền Bắc                                                                                    NaN     2026-01-16  S01561     VẬN HÀNH
+3  Lần 1       CPS  CPS-HNO-HMA-546TD  546 Trương Định, Phường Tương Mai, TP Hà Nội  Hà Nội  Miền Bắc                                                                                    NaN     2026-01-16  S01561     VẬN HÀNH
+4  Lần 1       CPS  CPS-HNO-HMA-546TD  546 Trương Định, Phường Tương Mai, TP Hà Nội  Hà Nội  Miền Bắc                                                                                    NaN     2026-01-16  S01561     VẬN HÀNH
+
+Sheet: Trade Audit
+Columns: ['Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Link hình ảnh ', 'Ngày thực hiện', 'Trade audit type', 'Category', 'Sub-category', 'KPI', 'Result', 'Ghi chú', 'Unnamed: 14']
+Samples:
+    Chấm Hệ thống         Mã cửa hàng                     Địa chỉ cửa hàng    Tỉnh      Miền                                                                                                                                                                  Link hình ảnh  Ngày thực hiện Trade audit type    Category
+0  Lần 1       CPS  CPS-HNO-THO-143NT  143 Nghi Tàm, Phường Tây Hồ, Hà Nội  Hà Nội  Miền Bắc  https://drive.google.com/drive/folders/1MFQz7tddwCbzGWj-JyYKXoz_jtcseJmH?usp=drive_link, https://drive.google.com/file/d/1MK6UgwNc_4eXqXkgutXqLywyHvwiorns/view?usp=drive_link     2026-01-16       Cellphones  BÀN TƯ VẤN
+1  Lần 1       CPS  CPS-HNO-THO-143NT  143 Nghi Tàm, Phường Tây Hồ, Hà Nội  Hà Nội  Miền Bắc                                                                                           https://drive.google.com/file/d/1MK6UgwNc_4eXqXkgutXqLywyHvwiorns/view?usp=drive_link     2026-01-16       Cellphones  BÀN TƯ VẤN
+2  Lần 1       CPS  CPS-HNO-THO-143NT  143 Nghi Tàm, Phường Tây Hồ, Hà Nội  Hà Nội  Miền Bắc                                                                                           https://drive.google.com/file/d/1MK6UgwNc_4eXqXkgutXqLywyHvwiorns/view?usp=drive_link     2026-01-16       Cellphones  BÀN TƯ VẤN
+3  Lần 1       CPS  CPS-HNO-THO-143NT  143 Nghi Tàm, Phường Tây Hồ, Hà Nội  Hà Nội  Miền Bắc                                                                                              https://drive.google.com/file/d/1w3z0LVJqVoHzbGW3G1qDEaezRhZ6tzpa/view?usp=sharing     2026-01-16       Cellphones  BÀN TƯ VẤN
+4  Lần 1       CPS  CPS-HNO-THO-143NT  143 Nghi Tàm, Phường Tây Hồ, Hà Nội  Hà Nội  Miền Bắc                                                                                           https://drive.google.com/file/d/1MK6UgwNc_4eXqXkgutXqLywyHvwiorns/view?usp=drive_link     2026-01-16       Cellphones  BÀN TƯ VẤN
+
+--- Month: 202602 ---
+
+Sheet: Mystery
+Columns: ['Stt', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'File ghi âm / ghi chú', 'Ngày thực hiện', 'Nội dung công việc', 'Nội dung công việc.1', 'Mã hạng mục', 'Category', 'KPI', 'Ghi chú trả lời', 'Trả lời', 'Scoring', 'Pass', 'Fail']
+Samples:
+   Stt  Hệ thống   Mã cửa hàng  Địa chỉ cửa hàng  Tỉnh  Miền  File ghi âm / ghi chú  Ngày thực hiện  Nội dung công việc  Nội dung công việc.1
+0    1        NaN          NaN               NaN   NaN   NaN                    NaN             NaN                 NaN                   NaN
+1    2        NaN          NaN               NaN   NaN   NaN                    NaN             NaN                 NaN                   NaN
+2    3        NaN          NaN               NaN   NaN   NaN                    NaN             NaN                 NaN                   NaN
+3    4        NaN          NaN               NaN   NaN   NaN                    NaN             NaN                 NaN                   NaN
+4    5        NaN          NaN               NaN   NaN   NaN                    NaN             NaN                 NaN                   NaN
+
+Sheet: Trade Audit Plus
+Columns: ['Plan', 'Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Link hình ảnh ', 'Ngày thực hiện', 'MSNV', 'Loại câu hỏi', 'Đối tượng', 'Mã câu hỏi', 'Câu hỏi chính', 'Câu hỏi phụ', 'Câu trả lời', 'Trả lời ngay', 'Trả lời phụ\n(~3 min)', 'Trả lời có tài liệu', 'Thang điểm', 'Thực đạt', 'Ghi chú không có điểm', 'Note', 'sub-question', 'Must']
+Samples:
+                                           Plan   Chấm Hệ thống         Mã cửa hàng                              Địa chỉ cửa hàng    Tỉnh      Miền                                                                                                                                                                                                                                                                                                                                                                                                                                                          Link hình ảnh  Ngày thực hiện    MSNV
+0  022026_L1_CPS-HNO-HMA-546TD_CPS Trade Plus 3  Lần 1       CPS  CPS-HNO-HMA-546TD  546 Trương Định, Phường Tương Mai, TP Hà Nội  Hà Nội  Miền Bắc  https://s3.cloud.cmctelecom.vn/cellphonesaudit/1770395110159-z7504174265072_6be23bb21efcfbacd3b844ac06925acc.jpg, https://s3.cloud.cmctelecom.vn/cellphonesaudit/1770395068320-z7509163161570_a024177875aa47fd2cc02c636de25eff.jpg, https://s3.cloud.cmctelecom.vn/cellphonesaudit/1770395068320-z7509163157660_65ef16b4fde8a3ada1e0376072cefc4a.jpg, https://s3.cloud.cmctelecom.vn/cellphonesaudit/1770395096545-z7509163246164_31f24491c9712017cda9ff03c3d635f3.jpg     2026-02-05  S01561
+1  022026_L1_CPS-HNO-HMA-546TD_CPS Trade Plus 3  Lần 1       CPS  CPS-HNO-HMA-546TD  546 Trương Định, Phường Tương Mai, TP Hà Nội  Hà Nội  Miền Bắc                                                                                                                                                                                                                                                                                                                                                                                 https://s3.cloud.cmctelecom.vn/cellphonesaudit/9ca27782-9c19-4c2e-890e-6513a3585ad6.m4a     2026-02-05  S01561
+2  022026_L1_CPS-HNO-HMA-546TD_CPS Trade Plus 3  Lần 1       CPS  CPS-HNO-HMA-546TD  546 Trương Định, Phường Tương Mai, TP Hà Nội  Hà Nội  Miền Bắc                                                                                                                                                                                                                                                                                                                                                                                                                                                                     NaN     2026-02-05  S01561
+3  022026_L1_CPS-HNO-HMA-546TD_CPS Trade Plus 3  Lần 1       CPS  CPS-HNO-HMA-546TD  546 Trương Định, Phường Tương Mai, TP Hà Nội  Hà Nội  Miền Bắc                                                                                                                                                                                                                                                                                                                                                                                                                                                                     NaN     2026-02-05  S01561
+4  022026_L1_CPS-HNO-HMA-546TD_CPS Trade Plus 3  Lần 1       CPS  CPS-HNO-HMA-546TD  546 Trương Định, Phường Tương Mai, TP Hà Nội  Hà Nội  Miền Bắc                                                                                                                                                                                                                                                                                                                                                                                                                                                                     NaN     2026-02-05  S01561
+
+Sheet: Trade Audit
+Columns: ['Plan', 'Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Link hình ảnh ', 'Ngày thực hiện', 'Trade audit type', 'Category', 'Sub-category', 'KPI', 'Result', 'Ghi chú', 'Unnamed: 15']
+Samples:
+                                           Plan   Chấm Hệ thống         Mã cửa hàng                            Địa chỉ cửa hàng      Tỉnh      Miền                                                Link hình ảnh  Ngày thực hiện Trade audit type
+0  022026_L1_CPS-AGI-CDO-272LL_CPS Trade Tủ máy  Lần 1       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam  https://cpsdrtadm.appmkt.vn/dashboard/plans/5689?tab=Android     2026-02-09           Tủ Máy
+1  022026_L1_CPS-AGI-CDO-272LL_CPS Trade Tủ máy  Lần 1       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                           NaN     2026-02-09           Tủ Máy
+2  022026_L1_CPS-AGI-CDO-272LL_CPS Trade Tủ máy  Lần 1       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                           NaN     2026-02-09           Tủ Máy
+3  022026_L1_CPS-AGI-CDO-272LL_CPS Trade Tủ máy  Lần 1       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                           NaN     2026-02-09           Tủ Máy
+4  022026_L1_CPS-AGI-CDO-272LL_CPS Trade Tủ máy  Lần 1       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                           NaN     2026-02-09           Tủ Máy
+
+--- Month: 202603 ---
+
+Sheet: Mystery
+Columns: ['Stt', 'Plan', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'File ghi âm / ghi chú', 'Ngày thực hiện', 'Nội dung công việc', 'Nội dung công việc.1', 'Mã hạng mục', 'Category', 'KPI', 'Ghi chú trả lời', 'Trả lời', 'Scoring', 'Pass', 'Fail']
+Samples:
+   Stt                                                     Plan Hệ thống         Mã cửa hàng                            Địa chỉ cửa hàng      Tỉnh      Miền                                                                                                                                                                                                            File ghi âm / ghi chú Ngày thực hiện Nội dung công việc
+0    1  202603_CPS-AGI-CDO-272LL_MysteryKhách hàng doanh nghiệp       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam  https://s3.cloud.cmctelecom.vn/cellphonesaudit/1773569398044-TC_03982.jpg, https://s3.cloud.cmctelecom.vn/cellphonesaudit/1773593103138-TC_04056.jpg, https://s3.cloud.cmctelecom.vn/cellphonesaudit/1773593112231-IMG_5214.jpg     2026-03-15           BẮT BUỘC
+1    2  202603_CPS-AGI-CDO-272LL_MysteryKhách hàng doanh nghiệp       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                                                                              https://s3.cloud.cmctelecom.vn/cellphonesaudit/1773569416344-16.08__15_thg_3__1.m4a     2026-03-15           BẮT BUỘC
+2    3  202603_CPS-AGI-CDO-272LL_MysteryKhách hàng doanh nghiệp       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                                                                                                                                                              NaN     2026-03-15           BẮT BUỘC
+3    4  202603_CPS-AGI-CDO-272LL_MysteryKhách hàng doanh nghiệp       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                                                                                                                                                              NaN     2026-03-15           BẮT BUỘC
+4    5  202603_CPS-AGI-CDO-272LL_MysteryKhách hàng doanh nghiệp       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                                                                                                                                                              NaN     2026-03-15           BẮT BUỘC
+
+Sheet: Trade Audit Plus
+Columns: ['Plan', 'Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Link hình ảnh ', 'Ngày thực hiện', 'MSNV', 'Loại câu hỏi', 'Đối tượng', 'Mã câu hỏi', 'Câu hỏi chính', 'Câu hỏi phụ', 'Câu trả lời', 'Trả lời ngay', 'Trả lời phụ\n(~3 min)', 'Trả lời có tài liệu', 'Thang điểm', 'Thực đạt', 'Ghi chú không có điểm', 'Note', 'sub-question', 'Must']
+Samples:
+                                             Plan   Chấm Hệ thống         Mã cửa hàng                            Địa chỉ cửa hàng      Tỉnh      Miền                                                                                                                                                                                                                                                                                                                                                                    Link hình ảnh  Ngày thực hiện    MSNV
+0  202603_L2_CPS-AGI-CDO-272LL_Trade Audit Plus 1  Lần 2       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam  https://s3.cloud.cmctelecom.vn/cellphonesaudit/1774533047694-z7661293519166_7643c0655c8e03153cef9a58766dbea4.jpg, https://s3.cloud.cmctelecom.vn/cellphonesaudit/1774533061290-l_i_1.jpg, https://s3.cloud.cmctelecom.vn/cellphonesaudit/1774533063479-l_i.jpg, https://s3.cloud.cmctelecom.vn/cellphonesaudit/1774533065346-z7661293449314_c9e158bc68283060309c186ad057a8e3.jpg     2026-03-26  S08476
+1  202603_L2_CPS-AGI-CDO-272LL_Trade Audit Plus 1  Lần 2       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                                                                                                                                                                                                                                              https://s3.cloud.cmctelecom.vn/cellphonesaudit/1774533115232-l_i.m4a     2026-03-26  S08476
+2  202603_L2_CPS-AGI-CDO-272LL_Trade Audit Plus 1  Lần 2       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                                                                                                                                                                                                                                                                                                               NaN     2026-03-26  S08476
+3  202603_L2_CPS-AGI-CDO-272LL_Trade Audit Plus 1  Lần 2       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                                                                                                                                                                                                                                                                                                               NaN     2026-03-26  S08476
+4  202603_L2_CPS-AGI-CDO-272LL_Trade Audit Plus 1  Lần 2       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                                                                                                                                                                                                                                                                                                               NaN     2026-03-26  S08476
+
+Sheet: Trade Audit
+Columns: ['Plan', 'Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Link hình ảnh ', 'Ngày thực hiện', 'Trade audit type', 'Category', 'Sub-category', 'KPI', 'Result', 'Ghi chú', 'Unnamed: 15']
+Samples:
+                                         Plan   Chấm Hệ thống         Mã cửa hàng                            Địa chỉ cửa hàng      Tỉnh      Miền                                                                           Link hình ảnh  Ngày thực hiện Trade audit type
+0  202603_L2_CPS-AGI-CDO-272LL_CPS Trade DEMO  Lần 2       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                      NaN     2026-03-26             DEMO
+1  202603_L2_CPS-AGI-CDO-272LL_CPS Trade DEMO  Lần 2       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam  https://s3.cloud.cmctelecom.vn/cellphonesaudit/056e508c-1dae-4ff6-82b7-be7889d9dc5c.jpg     2026-03-26             DEMO
+2  202603_L2_CPS-AGI-CDO-272LL_CPS Trade DEMO  Lần 2       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                      NaN     2026-03-26             DEMO
+3  202603_L2_CPS-AGI-CDO-272LL_CPS Trade DEMO  Lần 2       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                      NaN     2026-03-26             DEMO
+4  202603_L2_CPS-AGI-CDO-272LL_CPS Trade DEMO  Lần 2       CPS  CPS-AGI-CDO-272LL  272 Lê Lợi, Phường Châu Đốc, Tỉnh An Giang  An Giang  Miền Nam                                                                                      NaN     2026-03-26             DEMO

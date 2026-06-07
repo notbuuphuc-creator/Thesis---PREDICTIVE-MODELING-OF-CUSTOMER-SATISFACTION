@@ -1,0 +1,174 @@
+--- Nexus Plus ---
+ID
+check bc for form
+Return file BC
+Thời gian nộp File
+Deadline nghiệm thu
+Check BC 1
+Trạng thái nghiệm thu
+Kết quả sửa đổi
+Trạng thái báo cáo
+Nút báo cáo
+Count QL
+Count AM
+Ghi âm
+Tháng/Năm
+Ngày chấm
+Shop được chấm
+MSNV
+Họ và Tên
+Tài khoản Lark
+Trạng thái
+Chức vụ
+Thâm niên
+Điểm Trade Plus
+Check không đạt
+Tối đa tháng
+%Đạt
+%Đạt Vận hành cửa hàng
+%Đạt Chương trình khuyến mãi
+%Đạt Danh sách SPTT
+%Đạt Target / thực đạt của cá nhân/ shop các SPTT
+%Đạt Target/thực đạt doanh số cá nhân & shop
+%Đạt File target cầm tay
+%Đạt Target/ thực đạt trả góp của shop
+%Đạt Hàng bán từ kho DC
+%Đạt Chương trình S-Business
+%Đạt Ưu đãi KH mới - nhóm PK
+Tết - %Đạt Liệt kê ưu đãi theo giai đoạn
+Tết - %Đạt Điều kiện thanh toán FS
+Tết - %Đạt Chương trình MNGN
+Tết - %Đạt Voucher Mua online xuyên Tết
+Tết - %Đạt Chương trình tặng quà cây lì xì
+%Đạt Ưu đãi mua iPhone mới trong tháng 11
+%Đạt Chương trình ưu đãi khách hàng mới Apple
+%Đạt Lợi thế của chương trình thu cũ lên đời iPhone mới
+%Đạt Chính sách Smember
+%Đạt iPhone 16e hòa mạng
+%Đạt Chương trình Lên đời - Mua trước - Thu sau
+%Đạt Chương trình khuyến mãi S26
+%Đạt Voucher và điều kiện sử dụng KH mua điện thoại, laptop trong tháng
+%Đạt Ưu đãi trả góp 0% iPhone trong tháng
+Lần 1
+Lần 2
+Lần 3
+Tỉ lệ giải đáp nhanh
+Tỉ lệ giải đáp sau khi hỏi thêm
+Tỉ lệ sử dụng tài liệu để trả lời
+Tổng
+Thời gian thử việc
+Group
+SM&SUP
+AM
+Tên AM
+RSM
+Tên RSM
+Miền
+N/B
+Thời gian bắt đầu làm việc
+Họ và Tên for form
+Record Link
+Check trống link record
+Nhận xét cá nhân
+Nhận xét cửa hàng
+
+--- Nexus KHBM ---
+ID
+check bc for form
+Kết quả sửa đổi
+Return file BC
+Thời gian nộp file
+Deadline nghiệm thu
+Trạng thái nghiệm thu
+Trạng thái báo cáo
+Nút báo cáo
+Link recording
+Tháng/Năm
+Ngày chấm
+Shop được chấm
+Tên nhân viên
+TK Lark (nếu có)
+Chức vụ
+Trùng TK Lark
+%Đạt Mystery
+Check không đạt
+Đạt/Không đạt
+%Đạt Nghiệp vụ cơ bản
+Nhận xét chung
+Nhân viên tư vấn KHBM có đeo bảng tên/dây đeo
+Tiếp đón chủ động dắt xe, mời vào
+Nhân viên mở cửa, chủ động hỏi nhu cầu khách
+Cửa hàng vệ sinh sạch sẽ
+Quản lí có mặt tại sàn hay không
+Input tên
+Check bảng tên
+Check tiếp đón
+Check mở cửa
+Check vệ sinh
+Check quản lý ở sàn
+Tổng NVCB
+% Đạt CTKM iP17 Pro Max
+%Đạt Kỹ năng tư vấn
+%Đạt Chuyển đổi KHTN
+%Đạt Giới thiệu chương trình Sbiz
+%Đạt Hướng dẫn đăng ký
+%Đạt Chính sách ưu đãi
+Avg Sbiz
+%Đạt Giới thiệu chương trình 16e
+%Đạt Chi tiết chương trình
+%Đạt Thao tác kiểm tra
+%Đạt Kỹ năng tư vấn 16e
+Avg 16e
+Group
+SM&SUP
+AM
+Count QL
+Tên AM
+RSM
+Count AM
+Tên RSM
+Miền
+N/B
+Check BC
+Record Link
+Check trống Record link
+
+--- Report 10 Trade Audit Plus ---
+Chấm
+Hệ thống 
+Mã cửa hàng
+Địa chỉ cửa hàng
+Tỉnh
+Miền
+Nhân viên
+Link hình ảnh 
+Ngày thực hiện
+Sub cate
+Câu hỏi
+Trả lời
+Type
+Target
+Điểm
+Ghi Chú Vì Sao Không Đạt Đủ Điểm
+Note
+
+--- Report 10 Mystery ---
+
+
+--- Report 10 Trade Audit ---
+Chấm
+Hệ thống 
+Mã cửa hàng
+Địa chỉ cửa hàng
+Tỉnh
+Miền
+Nhân viên
+Link hình ảnh 
+Ngày thực hiện
+Trade audit type
+Category
+Sub-category
+KPI
+Result
+Ghi chú
+

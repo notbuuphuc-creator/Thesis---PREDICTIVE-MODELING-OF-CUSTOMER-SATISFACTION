@@ -1,0 +1,20 @@
+--- TRADE AUDIT PLUS COLUMNS ---
+Chấm
+Hệ thống 
+Mã cửa hàng
+Địa chỉ cửa hàng
+Tỉnh
+Miền
+Nhân viên
+Link hình ảnh 
+Ngày thực hiện
+Sub cate
+Câu hỏi
+Trả lời
+Type
+Target
+Điểm
+Ghi Chú Vì Sao Không Đạt Đủ Điểm
+Note
+
+--- MYSTERY COLUMNS ---

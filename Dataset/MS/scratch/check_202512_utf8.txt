@@ -1,0 +1,3 @@
+Sheets: ['Summary', 'Stores Summary', 'Trade Audit', 'Trade Audit Plus', 'Mystery']
+Plus cols: ['Chấm', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'Link hình ảnh ', 'Ngày thực hiện', 'MSNV', 'Mã câu hỏi', 'Loại câu hỏi', 'Câu hỏi chính', 'Câu hỏi phụ', 'Câu trả lời', 'Trả lời ngay', 'Trả lời phụ\n(~3 min)', 'Trả lời có tài liệu', 'Thang điểm', 'Thực đạt', 'Ghi chú không có điểm', 'Note', 'sub-question', 'Must']
+Mystery cols: ['Stt', 'Hệ thống ', 'Mã cửa hàng', 'Địa chỉ cửa hàng', 'Tỉnh', 'Miền', 'File ghi âm / ghi chú', 'Ngày thực hiện', 'Nội dung công việc', 'Mã hạng mục', 'Category', 'KPI', 'Ghi chú trả lời', 'Trả lời', 'Scoring', 'Pass', 'Fail']
